@@ -1,14 +1,14 @@
 class Katazuke < Formula
   desc "Developer workspace maintenance tool for tidying up git repositories"
   homepage "https://github.com/agrahamlincoln/katazuke"
-  version "1.0.0"
+  version "1.1.0"
 
   if OS.mac?
-    url "https://github.com/agrahamlincoln/katazuke/releases/download/v1.0.0/katazuke-1.0.0-darwin-arm64.tar.gz"
-    sha256 "66b9291117c5cc31e5964156a96981fdfea2c3148b1e157f6b36ac264750dd8f"
+    url "https://github.com/agrahamlincoln/katazuke/releases/download/v1.1.0/katazuke-1.1.0-darwin-arm64.tar.gz"
+    sha256 "014203048d3f116a154fe97c06477ab51472cd8afbff5aa01fe0b83b628df7c8"
   elsif OS.linux?
-    url "https://github.com/agrahamlincoln/katazuke/releases/download/v1.0.0/katazuke-1.0.0-linux-amd64.tar.gz"
-    sha256 "97ae8d39413886effc426cf188bc26e84e4c5cfc02da06d5d9d1cc83af54c52c"
+    url "https://github.com/agrahamlincoln/katazuke/releases/download/v1.1.0/katazuke-1.1.0-linux-amd64.tar.gz"
+    sha256 "c32c39702ea673533a310f3c5c33bfbe28af83e5cbf9ff2f511ef8b869eb987b"
   end
 
   def install
